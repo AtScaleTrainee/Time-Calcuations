@@ -1,7 +1,10 @@
-unique_name: internet_sales_catalog
+unique_name: time_calcs_catalog
 object_type: catalog
-label: Internet Sales
-description: The Internet Sales catalog contains the Internet Sales model which is based on AdventureWorks, a sample relational database from Microsoft that represents a fictional global manufacturing company. It models real-world business processes like product design, sales, purchasing, manufacturing, and human resources, making it a popular choice for learning, demos, and testing SQL Server features, data modeling, and analytics scenarios.
-version: 1.6
+label: Time Calculations Demo
+description: >-
+  A small AdventureWorks model for teaching time calculations: one fact, one
+  date hierarchy (a Retail 4-4-5 calendar), three measures and two calculation
+  groups that give every measure TY, LY, WoW and MoM over five report windows.
+version: 1.7
 aggressive_agg_promotion: false
 build_speculative_aggs: false

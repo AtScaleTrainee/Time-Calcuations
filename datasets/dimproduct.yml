@@ -1,22 +1,20 @@
 unique_name: dimproduct
 object_type: dataset
 label: dimproduct
-description: "Product master: English product name, product line, subcategory, and list price."
+description: Product master, one row per product (SKU).
 connection_id: Connection - training_atscale
 table: dimproduct
 
 columns:
-  - name: englishproductname
-    data_type: string
-  - name: listprice
-    data_type: double
   - name: productkey
     data_type: "long"
+  - name: englishproductname
+    data_type: string
   - name: productline
     data_type: string
   - name: productsubcategorykey
     data_type: "long"
   - name: productsubcategoryname
     data_type: string
-  - name: startdate
-    data_type: string
+  - name: listprice
+    data_type: double

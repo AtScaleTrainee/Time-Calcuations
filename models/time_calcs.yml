@@ -1,0 +1,34 @@
+unique_name: time_calcs
+object_type: model
+label: Time Calcs Demo
+description: >-
+  Sales by day and product, with the Time Window and Time Comparison
+  calculation groups on the Date Dimension's Retail 445 calendar.
+visible: true
+
+relationships:
+  - unique_name: factinternetsales_Date_Dimension
+    from:
+      dataset: factinternetsales
+      join_columns:
+        - orderdatekey
+    to:
+      dimension: Date Dimension
+      level: Day
+
+  - unique_name: factinternetsales_Product_Dimension
+    from:
+      dataset: factinternetsales
+      join_columns:
+        - productkey
+    to:
+      dimension: Product Dimension
+      level: Product Name
+
+metrics:
+  - unique_name: Sales Amount
+    folder: Measures
+  - unique_name: Order Quantity
+    folder: Measures
+  - unique_name: Average Selling Price
+    folder: Measures

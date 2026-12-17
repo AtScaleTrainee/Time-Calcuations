@@ -1,0 +1,9 @@
+unique_name: Average Selling Price
+object_type: metric_calc
+label: Average Selling Price
+description: >-
+  Sales Amount divided by Order Quantity: a ratio of sums, recomputed for
+  whatever window or comparison is in the query. Never an average of daily
+  averages.
+expression: "([Measures].[Sales Amount] / [Measures].[Order Quantity])"
+format: "$#,##0.00"

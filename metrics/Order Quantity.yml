@@ -1,8 +1,8 @@
 unique_name: Order Quantity
 object_type: metric
 label: Order Quantity
-description: "Total units / quantity sold; number of product units ordered across internet sales lines. Unit volume, not dollar revenue (see Sales Amount)."
+description: Units sold. Additive.
 calculation_method: sum
-format: general number
+format: "#,##0"
 dataset: factinternetsales
 column: orderquantity
