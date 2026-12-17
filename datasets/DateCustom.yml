@@ -56,7 +56,7 @@ columns:
     data_type: string
   - name: iso_8601_week_of_year
     data_type: "long"
-  - name: iso_8601_week_of_year_name_reporting_day_ctl
+  - name: iso_8601_wk_yr_nm_rpt_dy_ctl
     data_type: string
   - name: iso_8601_year
     data_type: datetime
@@ -92,105 +92,105 @@ columns:
     data_type: "long"
   - name: quarter_of_year_name
     data_type: string
-  - name: reporting_day
+  - name: rpt_day
     data_type: datetime
-  - name: reporting_day_lykey
+  - name: rpt_day_lykey
     data_type: datetime
-  - name: reporting_day_name
+  - name: rpt_day_name
     data_type: string
-  - name: reporting_day_of_half_year
+  - name: rpt_day_of_half_year
     data_type: "long"
-  - name: reporting_day_of_half_year_name
+  - name: rpt_day_of_half_year_name
     data_type: string
-  - name: reporting_day_of_month
+  - name: rpt_day_of_month
     data_type: "long"
-  - name: reporting_day_of_month_name
+  - name: rpt_day_of_month_name
     data_type: string
-  - name: reporting_day_of_quarter
+  - name: rpt_day_of_quarter
     data_type: "long"
-  - name: reporting_day_of_quarter_name
+  - name: rpt_day_of_quarter_name
     data_type: string
-  - name: reporting_day_of_week
+  - name: rpt_day_of_week
     data_type: "long"
-  - name: reporting_day_of_week_name
+  - name: rpt_day_of_week_name
     data_type: string
-  - name: reporting_day_of_year
+  - name: rpt_day_of_year
     data_type: "long"
-  - name: reporting_day_of_year_name
+  - name: rpt_day_of_year_name
     data_type: string
-  - name: reporting_half_year
+  - name: rpt_half_year
     data_type: datetime
-  - name: reporting_half_year_lykey
+  - name: rpt_half_year_lykey
     data_type: datetime
-  - name: reporting_half_year_name
+  - name: rpt_half_year_name
     data_type: string
-  - name: reporting_half_year_of_year
+  - name: rpt_half_year_of_year
     data_type: "long"
-  - name:  reporting_half_year_of_year_name
+  - name:  rpt_half_year_of_year_name
     data_type: string
-  - name: reporting_month
+  - name: rpt_month
     data_type: datetime
-  - name: reporting_month_lykey
+  - name: rpt_month_lykey
     data_type: datetime
-  - name: reporting_month_name
+  - name: rpt_month_name
     data_type: string
-  - name: reporting_month_name2
+  - name: rpt_month_name2
     data_type: string
-  - name: reporting_month_of_half_year
+  - name: rpt_month_of_half_year
     data_type: "long"
-  - name: reporting_month_of_half_year_name
+  - name: rpt_month_of_half_year_name
     data_type: string
-  - name: reporting_month_of_quarter
+  - name: rpt_month_of_quarter
     data_type: "long"
-  - name: reporting_month_of_quarter_name
+  - name: rpt_month_of_quarter_name
     data_type: string
-  - name: reporting_month_of_year
+  - name: rpt_month_of_year
     data_type: "long"
-  - name: reporting_month_of_year_name
+  - name: rpt_month_of_year_name
     data_type: string
-  - name: reporting_quarter
+  - name: rpt_quarter
     data_type: datetime
-  - name: reporting_quarter_lykey
+  - name: rpt_quarter_lykey
     data_type: datetime
-  - name: reporting_quarter_name
+  - name: rpt_quarter_name
     data_type: string
-  - name: reporting_quarter_of_half_year
+  - name: rpt_quarter_of_half_year
     data_type: "long"
-  - name: reporting_quarter_of_half_year_name
+  - name: rpt_quarter_of_half_year_name
     data_type: string
-  - name: reporting_quarter_of_year
+  - name: rpt_quarter_of_year
     data_type: "long"
-  - name: reporting_quarter_of_year_name
+  - name: rpt_quarter_of_year_name
     data_type: string
-  - name: reporting_week
+  - name: rpt_week
     data_type: datetime
-  - name: reporting_week_ctl
+  - name: rpt_week_ctl
     data_type: datetime
-  - name: reporting_week_lykey
+  - name: rpt_week_lykey
     data_type: datetime
-  - name: reporting_week_name
+  - name: rpt_week_name
     data_type: string
-  - name: reporting_week_of_half_year
+  - name: rpt_week_of_half_year
     data_type: "long"
-  - name: reporting_week_of_half_year_name
+  - name: rpt_week_of_half_year_name
     data_type: string
-  - name: reporting_week_of_month
+  - name: rpt_week_of_month
     data_type: "long"
-  - name: reporting_week_of_month_name
+  - name: rpt_week_of_month_name
     data_type: string
-  - name: reporting_week_of_quarter
+  - name: rpt_week_of_quarter
     data_type: "long"
-  - name: reporting_week_of_quarter_name
+  - name: rpt_week_of_quarter_name
     data_type: string
-  - name: reporting_week_of_year
+  - name: rpt_week_of_year
     data_type: "long"
-  - name: reporting_week_of_year_name
+  - name: rpt_week_of_year_name
     data_type: string
-  - name: reporting_year
+  - name: rpt_year
     data_type: datetime
-  - name: reporting_year_lykey
+  - name: rpt_year_lykey
     data_type: datetime
-  - name: reporting_year_name
+  - name: rpt_year_name
     data_type: string
   - name: week
     data_type: datetime
