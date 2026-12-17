@@ -2,7 +2,7 @@ unique_name: dimgender
 object_type: dataset
 label: dimgender
 description: "Gender lookup table: gender key and gender name."
-connection_id: Connection - Internet Sales
+connection_id: Connection - training_atscale
 table: dimgender
 
 columns:

@@ -2,7 +2,7 @@ unique_name: dimorder
 object_type: dataset
 label: dimorder
 description: "Sales order line master: order number, line number, order type, and currency."
-connection_id: Connection - Internet Sales
+connection_id: Connection - training_atscale
 table: dimorder
 
 columns:

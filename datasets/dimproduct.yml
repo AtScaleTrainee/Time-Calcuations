@@ -2,7 +2,7 @@ unique_name: dimproduct
 object_type: dataset
 label: dimproduct
 description: "Product master: English product name, product line, subcategory, and list price."
-connection_id: Connection - Internet Sales
+connection_id: Connection - training_atscale
 table: dimproduct
 
 columns:

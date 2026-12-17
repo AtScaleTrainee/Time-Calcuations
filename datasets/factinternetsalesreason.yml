@@ -2,7 +2,7 @@ unique_name: factinternetsalesreason
 object_type: dataset
 label: factinternetsalesreason
 description: "Bridge table mapping sales order lines to sales reasons (many-to-many)."
-connection_id: Connection - Internet Sales
+connection_id: Connection - training_atscale
 table: factinternetsalesreason
 
 columns:
